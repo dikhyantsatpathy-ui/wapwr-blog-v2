@@ -5,7 +5,7 @@ const posts = [
     title: 'Three containers, one command: my first Docker Compose stack',
     excerpt:
       'Mongo, Express and React in one file. It took four attempts before the frontend stopped calling the wrong host.',
-    author: 'Dikhyant Satapathy',
+    author: 'Supriya Mandal',
     tags: ['docker', 'compose'],
     coverImage: '/covers/containers.svg',
     content: `The first version of my compose file had the backend pointing at localhost. Inside a container, localhost is the container itself, so the API kept trying to reach a database that was not there. The fix was one line: use the service name, mongo, as the host.
@@ -18,7 +18,7 @@ Now docker compose up builds three services, creates a network, mounts a named v
     title: 'What I got wrong about React build-time environment variables',
     excerpt:
       'Vite replaces import.meta.env at build time. That means the API URL is frozen into the JavaScript bundle.',
-    author: 'Dikhyant Satapathy',
+    author: 'Supriya Mandal',
     tags: ['react', 'vite'],
     coverImage: '/covers/blueprint.svg',
     content: `I changed VITE_API_URL on the server, redeployed, and the frontend still called the old address. The reason is simple once you see it: Vite does a text replacement during the build. The value is baked into the bundle, so changing an environment variable later does nothing.
@@ -31,7 +31,7 @@ The lesson I wrote on a sticky note: for the frontend, the environment variable 
     title: 'A CI pipeline that actually fails when I break something',
     excerpt:
       'A workflow that always passes is decoration. I broke a test on purpose to check mine was real.',
-    author: 'Dikhyant Satapathy',
+    author: 'Supriya Mandal',
     tags: ['github-actions', 'testing'],
     coverImage: '/covers/pipeline.svg',
     content: `My first workflow installed dependencies and ran the build. It went green every time, including the time I deleted a validation rule by accident. That told me it was not testing anything useful.
@@ -44,7 +44,7 @@ To prove the pipeline was not lying, I removed the title check from the validato
     title: 'Cold starts on a free tier are a feature, not a bug',
     excerpt:
       'Render puts a free service to sleep after fifteen minutes. The first request after that takes about a minute.',
-    author: 'Dikhyant Satapathy',
+    author: 'Supriya Mandal',
     tags: ['render', 'deployment'],
     coverImage: '',
     content: `The first time I opened the deployed link after lunch, I thought the deployment was broken. A loading page sat there for almost a minute, then the blog appeared. That is the free tier waking up.
@@ -57,7 +57,7 @@ The honest trade-off: zero rupees, one minute of waiting.`,
     title: 'MongoDB Atlas: the IP allowlist bit me for an hour',
     excerpt:
       'The connection string was correct, the password was correct, and the backend still timed out.',
-    author: 'Dikhyant Satapathy',
+    author: 'Supriya Mandal',
     tags: ['mongodb', 'atlas'],
     coverImage: '/covers/blueprint.svg',
     content: `Atlas blocks every address that is not on the project allowlist by default. My laptop was not on it, and neither was Render. The error message only says that the server selection timed out after thirty seconds, which sounds like a network problem rather than a permissions problem.

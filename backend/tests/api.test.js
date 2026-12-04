@@ -10,7 +10,7 @@ const validPost = {
   excerpt: 'What I learned while wiring three containers together.',
   content:
     'Docker Compose lets me describe the database, the API and the frontend in one file, then start them in the right order with a single command.',
-  author: 'Dikhyant Satapathy',
+  author: 'Supriya Mandal',
   tags: ['docker', 'compose', 'mern'],
   coverImage: 'https://images.example.com/compose.png',
 }
